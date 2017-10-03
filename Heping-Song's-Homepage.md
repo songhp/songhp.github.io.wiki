@@ -70,7 +70,7 @@ Email: songhp@ujs.edu.cn
 - Compressive Sensing Resources [[link]](http://dsp.rice.edu/cs)
 - ISD -Iterative Support Detection [[link]](http://www.caam.rice.edu/~optimization/L1/ISD/)
 - DORE -Double overrelaxation thresholding [[link]](http://home.eng.iastate.edu/~ald/DORE.htm)
-- l1_magic [[link]](http://www.acm.caltech.edu/l1magic/)
+- l1_magic [[link]](https://statweb.stanford.edu/~candes/l1magic/)
 - SparseLab [[link]](http://sparselab.stanford.edu/)
 - SL0 Algorithm [[link]](http://ee.sharif.edu/~SLzero/)
 - Bregman Iterative l1-Regularization [[link]](http://www.caam.rice.edu/~optimization/L1/2006/10/bregman-iterative-algorithms-for.html)
